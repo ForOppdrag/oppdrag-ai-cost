@@ -1,10 +1,13 @@
 # Oppdrag AI Cost Calculator
 
+<p align="center"><a href="https://foroppdrag.github.io/oppdrag-ai-cost/"><img src="https://raw.githubusercontent.com/ForOppdrag/ForOppdrag/main/assets/cost.svg" width="100%" alt="Oppdrag AI Cost Calculator"></a></p>
+
+<p align="center"><a href="https://foroppdrag.github.io/oppdrag-ai-cost/"><img src="https://img.shields.io/badge/Launch-AI_Cost_Calculator-C16A3E?style=for-the-badge" alt="Launch AI Cost Calculator"></a></p>
+
+<p align="center"><a href="SCIENCE.md">Scientific methodology</a> · <a href="LICENSE">License</a> · <a href="https://github.com/ForOppdrag/oppdrag-ai-cost/actions">CI status</a> · <a href="https://github.com/ForOppdrag">Oppdrag Open Source Lab</a></p>
+
 **Science-informed AI project budgeting and total cost of ownership.**
 
-[![Launch calculator](https://img.shields.io/badge/Launch-AI_Cost_Calculator-C16A3E?style=for-the-badge)](https://foroppdrag.github.io/oppdrag-ai-cost/)
-
-The launch link becomes available after GitHub Pages deployment.
 
 Free, bilingual, browser-only tool for AI project scoping. Estimate effort by work package using three-point estimates, initial investment, recurring operations, nominal TCO and sensitivity. Export assumptions and results as JSON. No account or API required.
 
